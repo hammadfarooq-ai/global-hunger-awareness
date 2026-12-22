@@ -1,0 +1,35 @@
+# --- Third-party material we may not republish ---
+# Saved web pages and PDFs (rebuild with analysis/scripts/00_fetch_sources.py)
+data/raw/sources/*
+!data/raw/sources/urls.json
+# Full tables extracted from the 2026 Global Hunger Index, licensed CC BY-NC-ND 4.0
+# (rebuild with analysis/scripts/01_extract_ghi.py and 02_charts.py)
+data/raw/ghi_appendix_*.txt
+data/raw/ghi_table_*.txt
+data/processed/*.csv
+data/datasets/ghi_2026_with_iso.csv
+analysis/statistical_analysis/ghi_recomputed_scores.csv
+
+# --- Duplicates and build output ---
+report/generated/
+report/assets/charts_pdf/
+
+# --- Secrets ---
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+
+# --- System and tool files ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini

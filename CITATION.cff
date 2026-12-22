@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. Please also cite the original data sources."
+type: dataset
+title: "Global Hunger: From Crisis to Solutions"
+abstract: "An evidence-based research and awareness project on hunger trends from 2000 to 2026, root causes, solutions and a roadmap toward a hunger-free world. Desk study, not peer reviewed."
+authors:
+  - name: "Global Hunger Research, Solutions & Awareness Initiative"
+version: "1.0.0"
+date-released: "2026-12-22"
+repository-code: "https://github.com/hammadfarooq-ai/global-hunger-awareness"
+url: "https://github.com/hammadfarooq-ai/global-hunger-awareness"
+keywords:
+  - global hunger
+  - food security
+  - child nutrition
+  - sustainable development
+  - data visualization
+references:
+  - type: report
+    title: "2026 Global Hunger Index: No Security Without Food Security"
+    authors:
+      - name: "Welthungerhilfe (WHH)"
+      - name: "Institute for International Law of Peace and Armed Conflict (IFHV)"
+      - name: "Helvetas"
+    year: 2026
+    url: "https://www.globalhungerindex.org"

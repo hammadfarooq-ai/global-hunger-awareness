@@ -1,0 +1,5 @@
+indicator,mortality,stunting,undernourishment,wasting
+mortality,1.0,0.8,0.76,0.5
+stunting,0.8,1.0,0.76,0.53
+undernourishment,0.76,0.76,1.0,0.41
+wasting,0.5,0.53,0.41,1.0

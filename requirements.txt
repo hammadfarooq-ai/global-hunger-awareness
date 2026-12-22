@@ -1,0 +1,10 @@
+reportlab==4.4.5
+matplotlib==3.10.3
+pandas==2.3.0
+numpy==2.2.6
+scipy==1.16.0
+Pillow==11.2.1
+PyMuPDF==1.26.6
+nbformat==5.10.4
+requests==2.32.4
+pyspellchecker==0.9.1

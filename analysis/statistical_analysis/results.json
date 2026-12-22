@@ -1,0 +1,98 @@
+{
+ "summary_2000": {
+  "n": 115,
+  "mean": 26.1,
+  "median": 22.9,
+  "sd": 14.5,
+  "max": 64.4
+ },
+ "summary_2006": {
+  "n": 115,
+  "mean": 22.4,
+  "median": 19.9,
+  "sd": 12.1,
+  "max": 60.8
+ },
+ "summary_2012": {
+  "n": 108,
+  "mean": 19.3,
+  "median": 19.4,
+  "sd": 10.4,
+  "max": 59.6
+ },
+ "summary_2018": {
+  "n": 104,
+  "mean": 17.7,
+  "median": 16.4,
+  "sd": 9.5,
+  "max": 51.1
+ },
+ "summary_2026": {
+  "n": 98,
+  "mean": 17.2,
+  "median": 15.0,
+  "sd": 9.5,
+  "max": 47.0
+ },
+ "paired_2000_2026": {
+  "n": 97,
+  "mean_change": -11.3,
+  "median_change": -10.6,
+  "wilcoxon_p": 3.0423569075333926e-16,
+  "fell": 92,
+  "rose": 5,
+  "rose_names": [
+   "Fiji",
+   "Libya",
+   "Papua New Guinea",
+   "Solomon Islands",
+   "Syrian Arab Republic"
+  ]
+ },
+ "paired_2018_2026": {
+  "n": 98,
+  "mean_change": -0.69,
+  "median_change": -0.6,
+  "wilcoxon_p": 0.0036975532117496843,
+  "fell": 63,
+  "same": 3,
+  "rose": 32
+ },
+ "convergence_points": {
+  "slope": -0.46,
+  "r2": 0.57,
+  "p": 3.2081491010549484e-19
+ },
+ "convergence_percent": {
+  "spearman": -0.22,
+  "p": 0.03006935981539991,
+  "median_percent": -42.0
+ },
+ "spearman_2026": {
+  "mortality": {
+   "mortality": 1.0,
+   "stunting": 0.8,
+   "undernourishment": 0.76,
+   "wasting": 0.5
+  },
+  "stunting": {
+   "mortality": 0.8,
+   "stunting": 1.0,
+   "undernourishment": 0.76,
+   "wasting": 0.53
+  },
+  "undernourishment": {
+   "mortality": 0.76,
+   "stunting": 0.76,
+   "undernourishment": 1.0,
+   "wasting": 0.41
+  },
+  "wasting": {
+   "mortality": 0.5,
+   "stunting": 0.53,
+   "undernourishment": 0.41,
+   "wasting": 1.0
+  }
+ },
+ "corr_n": 122
+}
