@@ -1,6 +1,6 @@
 # Completion report
 
-Audit date: 22 December 2026. 798 files, 90 MB.
+Audit date: 22 December 2026. 800 files, 90 MB.
 
 ## Automatic checks
 
@@ -56,7 +56,7 @@ Audit date: 22 December 2026. 798 files, 90 MB.
 
 ### .
 
-`.gitattributes`, `.gitignore`, `CITATION.cff`, `CONTRIBUTING.md`, `README.md`, `requirements.txt`
+`.gitattributes`, `.gitignore`, `CITATION.cff`, `CONTRIBUTING.md`, `LICENSE`, `LICENSE-CONTENT`, `README.md`, `requirements.txt`
 
 ### analysis/notebooks
 

@@ -42,6 +42,8 @@
 - Hunger data change quickly. Check the latest IPC and UN releases before using figures for operations.
 
 ## Licences
+Our original text, charts and graphics are licensed under CC BY-NC 4.0, and our code under the MIT License. These licences do not cover third-party material.
+
 The 2026 GHI report is published under CC BY-NC-ND 4.0. We did not copy its figures, map or photographs. All charts here are original and were drawn from cited numbers. Anyone planning commercial use, or wishing to publish the full extracted dataset, should first contact the GHI publishers. SOFI 2026 and the Global Report on Food Crises 2026 are published under CC BY 4.0.
 
 ## Photo credits

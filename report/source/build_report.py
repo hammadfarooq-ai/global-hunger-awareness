@@ -145,7 +145,7 @@ def parse(text):
         else: S.append(Paragraph(inl(l), ST['b']))
 toc = TableOfContents(); toc.levelStyles = [P('t0', fontSize=10, leading=12.4, spaceBefore=0, spaceAfter=0, textColor=NAVY)]; toc.dotsMinLevel = 0; toc.tableStyle = TableStyle([('TOPPADDING', (0, 0), (-1, -1), 1.6), ('BOTTOMPADDING', (0, 0), (-1, -1), 3.4), ('LEFTPADDING', (0, 0), (-1, -1), 0), ('RIGHTPADDING', (0, 0), (-1, -1), 0)])
 legal = [Spacer(1, 1), Paragraph('Copyright and research disclaimer', PS('q', parent=ST['h2'], fontSize=20, leading=26))] + [Paragraph(inl(x), ST['b']) for x in [
- '© 2026 Global Hunger Research, Solutions & Awareness Initiative. The text and original charts may be shared for non-commercial education if the source is named. Third-party data and photographs keep their own licences.',
+ '© 2026 Global Hunger Research, Solutions & Awareness Initiative. The original text, charts and graphics are licensed under CC BY-NC 4.0: you may share and adapt them for non-commercial use if you give credit. The code is under the MIT License. Third-party data and photographs keep their own licences.',
  '**Suggested citation.** Global Hunger Research, Solutions & Awareness Initiative (2026). *Global Hunger: From Crisis to Solutions.* December 2026.',
  '**Independence.** This is an independent desk study. It is not published, endorsed or reviewed by the United Nations, the publishers of the Global Hunger Index or any other organisation cited in it.',
  '**How it was made.** The research, analysis, writing and design were carried out with the help of an AI system, using published sources. It has not been peer reviewed. An expert should review it before it is used for policy, funding or medical decisions.',

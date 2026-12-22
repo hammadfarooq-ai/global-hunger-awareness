@@ -2,15 +2,22 @@
 
 *This page is a summary, not legal advice.*
 
-## No open licence has been chosen yet
+## Our original work
 
-There is no `LICENSE` file. The owner has not selected a licence for the original code, text and graphics, so normal copyright applies. You can read the repository and fork it on GitHub under GitHub's terms.
+| Part | Licence | Covers |
+|---|---|---|
+| Code | [MIT](../LICENSE) | Python files in `analysis/scripts` and `report/source`, and the code in `analysis/notebooks` |
+| Content | [CC BY-NC 4.0](../LICENSE-CONTENT) | Our report, research pages, documentation, captions, scripts for videos, charts, maps, infographics and social images |
 
-The report itself allows this: *"The text and original charts may be shared for non-commercial education if the source is named."*
+**Code:** you may use, change and share it, including commercially. Keep the licence notice.
 
-For any other use, please open an issue and ask.
+**Content:** you may share and adapt it for non-commercial use. Give credit, link to the licence and say what you changed. For commercial use, please open an issue and ask.
 
-**Why this needs a decision:** the project contains different kinds of material, and one licence cannot cover all of it. A common choice would be MIT for code and CC BY-NC 4.0 for the original text and graphics.
+Suggested credit:
+
+> *Global Hunger: From Crisis to Solutions* (2026), Global Hunger Research, Solutions & Awareness Initiative. CC BY-NC 4.0. https://github.com/hammadfarooq-ai/global-hunger-awareness
+
+These licences cover only what we made. They give no rights to the third-party material below, even where it appears inside our work. For example, a social image that contains a CC BY photo must keep the photo credit.
 
 ## Third-party material keeps its own licence
 

@@ -16,6 +16,8 @@
 [![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)](#installation)
 [![SDG 2: Zero Hunger](https://img.shields.io/badge/SDG_2-Zero_Hunger-DDA63A)](https://sdgs.un.org/goals/goal2)
 [![Status: not peer reviewed](https://img.shields.io/badge/Status-not_peer_reviewed-B23A1E)](#methodology-and-limits)
+[![Code: MIT](https://img.shields.io/badge/Code-MIT-3565B5)](LICENSE)
+[![Content: CC BY-NC 4.0](https://img.shields.io/badge/Content-CC_BY--NC_4.0-3565B5)](LICENSE-CONTENT)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-00875A)](CONTRIBUTING.md)
 
 **[📘 Read the report](output/Global_Hunger_Research_Report_2026.pdf)** &nbsp;·&nbsp;
@@ -373,6 +375,8 @@ global-hunger-awareness/
 ├── assets/                 banner and README images
 ├── CONTRIBUTING.md
 ├── CITATION.cff
+├── LICENSE                 MIT, for the code
+├── LICENSE-CONTENT         CC BY-NC 4.0, for text and graphics
 └── requirements.txt
 ```
 
@@ -493,9 +497,12 @@ This work depends on the organisations that collect and publish hunger data:
 
 ## Licence and disclaimer
 
-**No open-source licence has been chosen yet, so there is no `LICENSE` file.** The report's text and original charts may be shared for non-commercial education if the source is named. For other uses, please ask first.
+| Our original work | Licence | In short |
+|---|---|---|
+| **Code** | [MIT](LICENSE) | Use, change and share it, including commercially. Keep the licence notice |
+| **Text, charts and graphics** | [CC BY-NC 4.0](LICENSE-CONTENT) | Share and adapt them for non-commercial use, with credit |
 
-**Third-party material keeps its own licence.** The original GHI report is included unmodified under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Full tables extracted from it are not published here, but you can rebuild them. Details: [LICENSING.md](documentation/LICENSING.md)
+**Third-party material is not covered by these licences and keeps its own terms.** The original GHI report is included unmodified under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Full tables extracted from it are not published here, but you can rebuild them. Details: [LICENSING.md](documentation/LICENSING.md)
 
 **Disclaimer:** none of the organisations named here has endorsed this project. Map boundaries do not imply any opinion on legal status. Nothing here is medical advice. A child who may be severely malnourished needs a health worker at once.
 

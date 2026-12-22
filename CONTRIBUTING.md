@@ -39,7 +39,7 @@ Thank you for helping. Researchers, developers, NGOs, students and volunteers ar
 4. Run `python -X utf8 audit.py` in `analysis/scripts`. All checks should pass.
 5. Open the pull request. Explain what changed and give your sources.
 
-By contributing, you confirm that you have the right to share the material. The project has no open licence yet, so please read [LICENSING.md](documentation/LICENSING.md) first.
+By contributing, you confirm that you have the right to share the material. You also agree that your code is released under the [MIT License](LICENSE), and your text and graphics under [CC BY-NC 4.0](LICENSE-CONTENT). See [LICENSING.md](documentation/LICENSING.md).
 
 ## Conduct
 
